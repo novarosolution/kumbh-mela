@@ -1,36 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# नाशिक कुंभ सेवा
 
-## Getting Started
+नाशिक-त्र्यंबकेश्वर सिंहस्थ कुंभ 2027 के लिए हिंदी वेबसाइट। गंगाजल, पंडित बुकिंग, कुंभ किट और यात्रा गाइड।
 
-First, run the development server:
+यह स्वतंत्र सेवा साइट है। सरकारी पोर्टल नहीं है।
+
+## लोकल चलाना
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+फिर ब्राउज़र में [http://localhost:3000](http://localhost:3000) खोलें।
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## अभी क्या सेट करना है
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`lib/site.ts` में ये बदलें:
 
-## Learn More
+- `whatsapp` — देश कोड के साथ नंबर, जैसे `9198XXXXXXXX`
+- `phoneDisplay`
+- `email`
+- `url` — असली डोमेन, SEO के लिए जरूरी
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+डेटाबेस और पेमेंट बाद में जोड़ा जाएगा। अभी ऑर्डर व्हाट्सऐप पर जाता है।
